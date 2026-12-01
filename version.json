@@ -1,9 +1,8 @@
 {
-  "version": "2.4.0",
-  "datum": "2026-11-30",
+  "version": "2.5.0",
+  "datum": "2026-12-01",
   "download": "https://cloud.mahr-edv.com/apps/files/files/2067461?dir=/APPS_for_Mahr/Wartinator/Wartinator",
   "neuigkeiten": [
-    "Gesamtdateien lassen sich per Drag and Drop laden",
-    "Die M365-Auswertung heißt jetzt M365 Wartungsautomatik"
+    "Ab sofort mi Versionsprüfung"
   ]
 }
