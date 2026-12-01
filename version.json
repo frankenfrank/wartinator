@@ -1,10 +1,9 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "datum": "2026-12-01",
-  "download": "https://cloud.mahr-edv.com/apps/files/files/2067461?dir=/APPS_for_Mahr/Wartinator/Wartinator",
+  "download": "https://cloud.mahr-edv.com/apps/files/files/2067461?dir=/APPS_for_Mahr/Wartinator",
   "neuigkeiten": [
-    "Neu: Hinweis im Popup, sobald eine neue Version vorliegt",
-    "Neu: Gesamtdateien lassen sich per Drag and Drop laden",
-    "Geändert: Die M365-Auswertung heißt jetzt M365 Wartungsautomatik"
+    "Neu: Installationsanleitung im Nextcloud-Ordner",
+    "Geändert: Der Download-Knopf im Update-Hinweis öffnet den Nextcloud-Ordner mit der Anleitung"
   ]
 }
